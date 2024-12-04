@@ -17,3 +17,4 @@ Developing connected to VSCode as a SSH tunnel is really comfortable, so here's 
 1. Get your IP. From the enp1s0 network interface
 > ´ifconfig´
 1. From your physical machine, do ssh yourVMUserName@yourIP
+> ssh jorge@192.168.124.179
