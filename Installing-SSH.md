@@ -18,3 +18,9 @@ Developing connected to VSCode as a SSH tunnel is really comfortable, so here's 
 > ´ifconfig´
 1. From your physical machine, do ssh yourVMUserName@yourIP
 > ssh jorge@192.168.124.179
+
+# How to get it done automatically 
+1. Make an ssh key
+> ssh-keygen 
+1. Share that key to the VM 
+> ssh-copy-id -i .ssh/id_ed25519 jorge@192.168.124.179
