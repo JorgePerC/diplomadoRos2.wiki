@@ -21,6 +21,6 @@ Developing connected to VSCode as a SSH tunnel is really comfortable, so here's 
 
 # How to get it done automatically 
 1. Make an ssh key
-> ssh-keygen 
+> ssh-keygen -t ed25519
 1. Share that key to the VM 
 > ssh-copy-id -i .ssh/id_ed25519 jorge@192.168.124.179
